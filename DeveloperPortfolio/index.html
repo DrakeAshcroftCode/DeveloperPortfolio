@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Drake Ashcroft — Developer Portfolio</title>
+    <meta name="description" content="Developer portfolio for Drake Ashcroft — projects, skills, and contact." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-text">Drake Ashcroft</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+            Menu
+          </button>
+          <div id="nav-links" class="nav-links">
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Software Developer</p>
+            <h1>Hi, I’m <span class="accent">Drake Ashcroft</span>.</h1>
+            <p class="lede">
+              I build practical apps and games with clean UI, strong fundamentals, and a focus on
+              polish. Here’s my work in one place.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn primary" href="#projects">View Projects</a>
+              <a class="btn" href="#contact">Get in Touch</a>
+            </div>
+
+            <div class="hero-links" aria-label="Quick links">
+              <a href="#" aria-label="GitHub (add your link)">GitHub</a>
+              <a href="#" aria-label="LinkedIn (add your link)">LinkedIn</a>
+              <a href="#" aria-label="Resume (add your link)">Resume</a>
+            </div>
+          </div>
+
+          <div class="hero-card" aria-label="Profile photo">
+            <div class="photo-frame">
+              <!-- Replace the src with your photo: images/profile.jpg -->
+              <img
+                src="images/profile.jpg"
+                alt="Portrait of Drake Ashcroft"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="photo-fallback" style="display:none;">
+                <div class="photo-initials" aria-hidden="true">DA</div>
+                <p class="photo-hint">Add your photo at <code>images/profile.jpg</code></p>
+              </div>
+            </div>
+
+            <div class="hero-meta">
+              <div class="meta-row">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Ontario, Canada</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Focus</span>
+                <span class="meta-value">Apps • Tools • Game Systems</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Currently</span>
+                <span class="meta-value">Building Icebench GM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Projects</h2>
+            <p>A selection of things I’m building and iterating on.</p>
+          </div>
+
+          <div class="grid projects-grid">
+            <!-- Project Card: Icebench GM -->
+            <article class="card project-card">
+              <div class="card-top">
+                <div class="project-badge">Featured</div>
+                <h3>Icebench GM</h3>
+                <p class="muted">
+                  A hockey management simulator focused on lineup building, player development,
+                  roster rules, and long-term franchise strategy.
+                </p>
+              </div>
+
+              <div class="tags" aria-label="Project tags">
+                <span class="tag">Simulation</span>
+                <span class="tag">Sports</span>
+                <span class="tag">UI/UX</span>
+              </div>
+
+              <div class="project-actions">
+                <a class="btn small" href="#" aria-label="Live demo (add link)">Live Demo</a>
+                <a class="btn small" href="#" aria-label="Source code (add link)">Source</a>
+                <a class="btn small" href="#" aria-label="Devlog (add link)">Devlog</a>
+              </div>
+
+              <div class="project-note">
+                <strong>Next:</strong> Add screenshots, a features list, and a short “design goals” section.
+              </div>
+            </article>
+
+            <!-- Placeholder Card for future projects -->
+            <article class="card project-card placeholder">
+              <div class="card-top">
+                <h3>Next Project</h3>
+                <p class="muted">
+                  This slot is ready. Add another project card by copying the Icebench GM one.
+                </p>
+              </div>
+              <div class="project-actions">
+                <a class="btn small" href="#contact">Suggest a Collab</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section alt">
+        <div class="container two-col">
+          <div>
+            <h2>About</h2>
+            <p>
+              I’m a developer who enjoys building systems that feel good to use — clean interfaces,
+              thoughtful workflows, and sturdy code behind the scenes.
+            </p>
+            <p>
+              I’m especially drawn to simulation and management-style projects where design decisions
+              and balance matter. Icebench GM is my current flagship build.
+            </p>
+          </div>
+
+          <div class="card about-card">
+            <h3>What I value</h3>
+            <ul class="checklist">
+              <li>Readable, maintainable code</li>
+              <li>Fast, responsive UI</li>
+              <li>Clear problem framing</li>
+              <li>Iterate small → ship often</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Skills</h2>
+            <p>Swap these out for your actual stack as you like.</p>
+          </div>
+
+          <div class="grid skills-grid">
+            <div class="card">
+              <h3>Languages</h3>
+              <p class="muted">C#, JavaScript, SQL</p>
+            </div>
+            <div class="card">
+              <h3>Frameworks</h3>
+              <p class="muted">.NET, ASP.NET Core, MVC</p>
+            </div>
+            <div class="card">
+              <h3>Tools</h3>
+              <p class="muted">Git, GitHub, VS / VS Code</p>
+            </div>
+            <div class="card">
+              <h3>Interests</h3>
+              <p class="muted">Simulation design, UI polish, game systems</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section alt">
+        <div class="container contact">
+          <div>
+            <h2>Contact</h2>
+            <p>
+              Want to chat about a project, collaboration, or internship? Send me a note.
+            </p>
+          </div>
+
+          <div class="card contact-card">
+            <form id="contactForm">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" placeholder="Your name" required />
+              </label>
+
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+              </label>
+
+              <label>
+                <span>Message</span>
+                <textarea name="message" rows="5" placeholder="What’s up?" required></textarea>
+              </label>
+
+              <button class="btn primary" type="submit">Send</button>
+
+              <p class="form-hint">
+                This form is “static” by default. It will open your email client unless you wire it
+                to a form service.
+              </p>
+            </form>
+
+            <div class="contact-links">
+              <a href="mailto:your.email@example.com">your.email@example.com</a>
+              <span class="dot" aria-hidden="true">•</span>
+              <a href="#" aria-label="GitHub (add your link)">GitHub</a>
+              <span class="dot" aria-hidden="true">•</span>
+              <a href="#" aria-label="LinkedIn (add your link)">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Drake Ashcroft</p>
+        <p class="muted">Built with plain HTML/CSS. Simple, fast, and deployable anywhere.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
